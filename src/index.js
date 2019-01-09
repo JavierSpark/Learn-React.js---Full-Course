@@ -1,5 +1,6 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import MyApp from "../src/MyApp.js" 
+import App from "../src/App"
 
-ReactDOM.render(<MyApp/>,document.getElementById('root'))
+
+ReactDOM.render(<App/>,document.getElementById('root'))
