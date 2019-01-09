@@ -1,5 +1,16 @@
-import React from  "react"
-import ReactDOM from  "react-dom"
+import React from "react"
+import ReactDOM from "react-dom"
 
-// JSX
-ReactDOM.render(<div><h1>Hello!</h1><p>Some paragraph</p></div>, document.getElementById('root'))
+function MyApp() {
+    return ( //JSX
+    <div>
+        <ul> Let's make a cake
+            <li>Milk</li>
+            <li>Flour</li>
+            <li>Eggs</li>
+        </ul>
+    </div>
+    )
+}
+
+ReactDOM.render(<MyApp/>,document.getElementById('root'))
