@@ -1,6 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import App from "../src/App"
+import TodoApp1 from "../src/TodoApp1"
 
-
-ReactDOM.render(<App/>,document.getElementById('root'))
+ReactDOM.render(<TodoApp1/>,document.getElementById('root'))
