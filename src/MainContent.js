@@ -1,8 +1,9 @@
 import React from "react"
+import "../src/style.css"
 
 function MainContent() {
     return (
-        <div>
+        <div className= "content">
         <nav>             
             <ul> 
                 <li>1</li>{/*This is an element */}

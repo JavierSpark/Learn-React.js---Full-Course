@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+}
+
+.navbar{
+    background-color: gray;
+    height: 100px;
+    color: whitesmoke;
+    margin-bottom: 15px;
+    text-align: 30px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    background-color: lightpink;
+    height: 150px;
+    color: black;
+    margin-bottom: 15px;
+    text-align: 30px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer{
+    background-color: black;
+    height: 100px;
+    color: whitesmoke;
+    margin-bottom: 15px;
+    text-align: 30px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
