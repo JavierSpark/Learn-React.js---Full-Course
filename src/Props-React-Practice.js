@@ -20,32 +20,21 @@ ReactDOM.render(<App/>,document.getElementById('root'))
 // Spend time practicing the style of your Joke component
 
 import React from "react"
-import ReactDOM from "react-dom"
 import Joke from "../src/Joke"
+import jokesData from "../src/jokesData" // Works like a JSON object from an API
 
-ReactDOM.render(
-    <div>
-    <Joke
-    question ="1"
-    punchLine = "2"
-    />
-    <Joke
-    
-    punchLine = "4"
-    />
-    <Joke
-    question ="5"
-    punchLine = "6"
-    />
-    <Joke
-    question ="7"
-    punchLine = "8"
-    />
-    <Joke
-    question ="9"
-    punchLine = "00"
-    />
-    </div> 
-    ,document.getElementById('root')    
+function PropsReactPractice () {
+  const jokeComponents = jokesData.map((joke) => { // Creates a componente from an object
+    return (
+      <Joke key= {joke.id} question= {joke.question} punchLine = {joke.punchLine}/>
     )
 
+  })
+  return (
+    <div>
+    {jokeComponents}
+    </div> 
+  )
+}
+
+export default PropsReactPractice
