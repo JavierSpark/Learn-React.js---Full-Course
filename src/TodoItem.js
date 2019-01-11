@@ -1,11 +1,11 @@
 import React from "react"
 import "../src/style.css"
 
-function TodoItem() {
+function TodoItem(props) {
     return (
         <div className = "Todo-item">
-            <input type="checkbox" />
-            <p>Placeholder text here</p>
+            <input type="checkbox" checked={props.toDo.completed} /> 
+            <p>{props.toDo.text}</p>
         </div>
     )
 }
