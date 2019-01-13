@@ -1,5 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import State from "../src/State"
+import StatePractice from "../src/State-Practice"
 
-ReactDOM.render(<State/>,document.getElementById('root'))
+ReactDOM.render(<StatePractice/>,document.getElementById('root'))
