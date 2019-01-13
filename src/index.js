@@ -1,5 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import App from "../src/App"
+import HandlingEvents from "../src/Handling-Events"
 
-ReactDOM.render(<App/>,document.getElementById('root'))
+ReactDOM.render(<HandlingEvents/>,document.getElementById('root'))
