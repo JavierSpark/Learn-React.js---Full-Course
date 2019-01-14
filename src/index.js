@@ -1,5 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import TodoApp6 from "../src/TodoApp6"
+import ConditionalRendering from "../src/Conditional-Rendering"
 
-ReactDOM.render(<TodoApp6/>,document.getElementById('root'))
+ReactDOM.render(<ConditionalRendering/>,document.getElementById('root'))
