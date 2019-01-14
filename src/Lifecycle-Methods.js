@@ -28,6 +28,16 @@ class LifecycleMethodsP1 extends React.Component {
         // Clean up code before a component dissapear
     })
 
+    static getDerivedStateFromProps(props, state) {
+        // Return the new,nupdated state based upon the props
+        // Rare caces when a component takes props from a parent and sets
+        // it's own state based on those props
+    }
+
+    getSnapshotBeforeUpdate() { 
+        // Creates a backup data of the current state of thing as an snapshot
+    }
+
     render () { // Render is a Lifecycle method, can be called many times usually each time something changes
         return (
             <div>
