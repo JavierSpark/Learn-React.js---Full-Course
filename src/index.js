@@ -1,5 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import ConditionalRendering from "../src/Conditional-Rendering"
+import ConditionalRendering2 from "../src/Conditional-Rendering2"
 
-ReactDOM.render(<ConditionalRendering/>,document.getElementById('root'))
+ReactDOM.render(<ConditionalRendering2/>,document.getElementById('root'))
