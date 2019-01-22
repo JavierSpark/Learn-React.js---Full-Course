@@ -1,5 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import TodoApp6 from "../src/TodoApp6"
+import FetchingDataFromAPI from "../src/Fetching-Data-From-API"
 
-ReactDOM.render(<TodoApp6/>,document.getElementById('root'))
+ReactDOM.render(<FetchingDataFromAPI/>,document.getElementById('root'))
