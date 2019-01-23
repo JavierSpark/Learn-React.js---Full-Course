@@ -1,5 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import FetchingDataFromAPI from "../src/Fetching-Data-From-API"
+import Forms from "../src/Forms"
 
-ReactDOM.render(<FetchingDataFromAPI/>,document.getElementById('root'))
+ReactDOM.render(<Forms/>,document.getElementById('root'))
