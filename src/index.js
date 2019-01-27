@@ -1,5 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import Forms from "../src/Forms"
+import FormsPractice from "../src/Forms-Practice"
 
-ReactDOM.render(<Forms/>,document.getElementById('root'))
+ReactDOM.render(<FormsPractice/>,document.getElementById('root'))
