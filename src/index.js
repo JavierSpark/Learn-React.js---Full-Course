@@ -1,5 +1,5 @@
 import React from "react"
 import ReactDOM from "react-dom"
-import MemeGenerator from "../src/MemeGenerator-Project"
+import Tips from "../src/Tips-For-Modern-Apps"
 
-ReactDOM.render(<MemeGenerator/>,document.getElementById('root'))
+ReactDOM.render(<Tips/>,document.getElementById('root'))
